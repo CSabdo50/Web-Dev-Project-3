@@ -1,0 +1,15 @@
+.card-img{
+    width: 100px;
+}
+.card{
+    background-color: #ddebf8;
+    padding: 20px;
+    display : flex ;
+    justify-content: space-around;
+    width: 400px;
+    margin: 20px auto ;
+    text-align: center;
+    border-bottom: 8px solid #d8cefe;
+    color: #2b2839 ; 
+    font-family:Verdana, Tahoma, sans-serif
+}
